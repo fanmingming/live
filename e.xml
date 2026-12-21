@@ -71880,10 +71880,13 @@
 		<title lang="zh">鹿鼎记(闽)1-2</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261221000000 +0800" stop="20261221004000 +0800">
-		<title lang="zh">精彩呈现</title>
+		<title lang="zh">鹿鼎记(2)</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261221004000 +0800" stop="20261221015000 +0800">
-		<title lang="zh">寻色中国(3-4)</title>
+	<programme channel="厦门卫视" start="20261221004000 +0800" stop="20261221011500 +0800">
+		<title lang="zh">寻色中国(3)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261221011500 +0800" stop="20261221015000 +0800">
+		<title lang="zh">寻色中国(4)</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261221015000 +0800" stop="20261221021500 +0800">
 		<title lang="zh">闽南通</title>
@@ -71891,8 +71894,11 @@
 	<programme channel="厦门卫视" start="20261221021500 +0800" stop="20261221030500 +0800">
 		<title lang="zh">斗阵来看戏</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261221030500 +0800" stop="20261221043500 +0800">
-		<title lang="zh">我的继父是偶像(35-36)</title>
+	<programme channel="厦门卫视" start="20261221030500 +0800" stop="20261221035000 +0800">
+		<title lang="zh">我的继父是偶像(35)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261221035000 +0800" stop="20261221043500 +0800">
+		<title lang="zh">我的继父是偶像(36)</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261221043500 +0800" stop="20261221053000 +0800">
 		<title lang="zh">印象中国</title>
@@ -71904,7 +71910,7 @@
 		<title lang="zh">斗阵来看戏</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261221070000 +0800" stop="20261221070500 +0800">
-		<title lang="zh">国歌</title>
+		<title lang="zh">中华人民共和国国歌</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261221070500 +0800" stop="20261221073500 +0800">
 		<title lang="zh">两岸新新闻</title>
@@ -71918,8 +71924,14 @@
 	<programme channel="厦门卫视" start="20261221084000 +0800" stop="20261221092000 +0800">
 		<title lang="zh">印象中国</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261221092000 +0800" stop="20261221120000 +0800">
-		<title lang="zh">一粒红尘(37-39)</title>
+	<programme channel="厦门卫视" start="20261221092000 +0800" stop="20261221101300 +0800">
+		<title lang="zh">一粒红尘(37)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261221101300 +0800" stop="20261221110600 +0800">
+		<title lang="zh">一粒红尘(38)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261221110600 +0800" stop="20261221120000 +0800">
+		<title lang="zh">一粒红尘(39)</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261221120000 +0800" stop="20261221130000 +0800">
 		<title lang="zh">斗阵来看戏</title>
@@ -71927,14 +71939,23 @@
 	<programme channel="厦门卫视" start="20261221130000 +0800" stop="20261221134000 +0800">
 		<title lang="zh">斗阵来讲古</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261221134000 +0800" stop="20261221152500 +0800">
-		<title lang="zh">小别离(42-43)</title>
+	<programme channel="厦门卫视" start="20261221134000 +0800" stop="20261221143200 +0800">
+		<title lang="zh">小别离(42)</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261221152500 +0800" stop="20261221171500 +0800">
-		<title lang="zh">独立纵队(35-36)</title>
+	<programme channel="厦门卫视" start="20261221143200 +0800" stop="20261221152500 +0800">
+		<title lang="zh">小别离(43)</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261221171500 +0800" stop="20261221173500 +0800">
-		<title lang="zh">早餐中国第五季(23-24)</title>
+	<programme channel="厦门卫视" start="20261221152500 +0800" stop="20261221162000 +0800">
+		<title lang="zh">独立纵队(35)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261221162000 +0800" stop="20261221171500 +0800">
+		<title lang="zh">独立纵队(36)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261221171500 +0800" stop="20261221172500 +0800">
+		<title lang="zh">早餐中国(23)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261221172500 +0800" stop="20261221173500 +0800">
+		<title lang="zh">早餐中国(24)</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261221173500 +0800" stop="20261221180000 +0800">
 		<title lang="zh">小海豚</title>
@@ -71946,13 +71967,19 @@
 		<title lang="zh">厦视新闻</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261221190000 +0800" stop="20261221193500 +0800">
-		<title lang="zh">新闻联播</title>
+		<title lang="zh">转播中央台新闻联播</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261221193500 +0800" stop="20261221211500 +0800">
-		<title lang="zh">父辈的荣耀(4-5)</title>
+	<programme channel="厦门卫视" start="20261221193500 +0800" stop="20261221202500 +0800">
+		<title lang="zh">父辈的荣耀(4)</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261221211500 +0800" stop="20261221213000 +0800">
-		<title lang="zh">早餐中国第五季(23-24)</title>
+	<programme channel="厦门卫视" start="20261221202500 +0800" stop="20261221211500 +0800">
+		<title lang="zh">父辈的荣耀(5)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261221211500 +0800" stop="20261221212200 +0800">
+		<title lang="zh">早餐中国(23)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261221212200 +0800" stop="20261221213000 +0800">
+		<title lang="zh">早餐中国(24)</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261221213000 +0800" stop="20261221220000 +0800">
 		<title lang="zh">两岸新新闻</title>
@@ -71964,7 +71991,7 @@
 		<title lang="zh">两岸秘密档案</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261221232000 +0800" stop="20261221235900 +0800">
-		<title lang="zh">鹿鼎记(3-4)</title>
+		<title lang="zh">鹿鼎记(3)</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261222000000 +0800" stop="20261222001000 +0800">
 		<title lang="zh">鹿鼎记(闽)(3)</title>
@@ -77628,11 +77655,8 @@
 	<programme channel="宁夏卫视" start="20261221070100 +0800" stop="20261221073000 +0800">
 		<title lang="zh">宁夏新闻联播</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261221073000 +0800" stop="20261221075200 +0800">
+	<programme channel="宁夏卫视" start="20261221073000 +0800" stop="20261221081000 +0800">
 		<title lang="zh">新闻早点到</title>
-	</programme>
-	<programme channel="宁夏卫视" start="20261221075200 +0800" stop="20261221081000 +0800">
-		<title lang="zh">家园(1)</title>
 	</programme>
 	<programme channel="宁夏卫视" start="20261221081000 +0800" stop="20261221082200 +0800">
 		<title lang="zh">国宝时刻(1)</title>
