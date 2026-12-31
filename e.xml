@@ -62993,6 +62993,9 @@
 		<display-name lang="zh">动画</display-name>
 	</channel>
 	<channel id="动画">
+		<display-name lang="zh">宝宝动画专区</display-name>
+	</channel>
+	<channel id="动画">
 		<display-name lang="zh">少儿动画专区</display-name>
 	</channel>
 	<programme channel="动画" start="20261225000000 +0800" stop="20261225000400 +0800">
@@ -69729,20 +69732,44 @@
 	<programme channel="厦门卫视" start="20261230232000 +0800" stop="20261231000000 +0800">
 		<title lang="zh">鹿鼎记(闽)21-22</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261231000000 +0800" stop="20261231010000 +0800">
-		<title lang="zh">精彩呈现</title>
+	<programme channel="厦门卫视" start="20261231000000 +0800" stop="20261231001000 +0800">
+		<title lang="zh">鹿鼎记(21)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261231001000 +0800" stop="20261231010000 +0800">
+		<title lang="zh">鹿鼎记(22)</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261231010000 +0800" stop="20261231013000 +0800">
 		<title lang="zh">印象中国</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261231013000 +0800" stop="20261231061000 +0800">
+	<programme channel="厦门卫视" start="20261231013000 +0800" stop="20261231015500 +0800">
+		<title lang="zh">新闻斗阵讲</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261231015500 +0800" stop="20261231022500 +0800">
+		<title lang="zh">斗阵来讲古</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261231022500 +0800" stop="20261231031500 +0800">
+		<title lang="zh">斗阵来看戏</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261231031500 +0800" stop="20261231040000 +0800">
+		<title lang="zh">最佳前男友(11)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261231040000 +0800" stop="20261231044500 +0800">
+		<title lang="zh">最佳前男友(12)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261231044500 +0800" stop="20261231051500 +0800">
+		<title lang="zh">印象中国</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261231051500 +0800" stop="20261231054500 +0800">
+		<title lang="zh">斗阵来讲古</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261231054500 +0800" stop="20261231061000 +0800">
 		<title lang="zh">新闻斗阵讲</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261231061000 +0800" stop="20261231070000 +0800">
 		<title lang="zh">斗阵来看戏</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261231070000 +0800" stop="20261231070500 +0800">
-		<title lang="zh">国歌</title>
+		<title lang="zh">中华人民共和国国歌</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261231070500 +0800" stop="20261231073500 +0800">
 		<title lang="zh">两岸新新闻</title>
@@ -69756,8 +69783,14 @@
 	<programme channel="厦门卫视" start="20261231084000 +0800" stop="20261231092000 +0800">
 		<title lang="zh">斗阵来讲古</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261231092000 +0800" stop="20261231120000 +0800">
-		<title lang="zh">百万新娘之爱无悔(25-27)</title>
+	<programme channel="厦门卫视" start="20261231092000 +0800" stop="20261231101300 +0800">
+		<title lang="zh">百万新娘之爱无悔(25)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261231101300 +0800" stop="20261231110600 +0800">
+		<title lang="zh">百万新娘之爱无悔(26)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261231110600 +0800" stop="20261231120000 +0800">
+		<title lang="zh">百万新娘之爱无悔(27)</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261231120000 +0800" stop="20261231130000 +0800">
 		<title lang="zh">斗阵来看戏</title>
@@ -69765,11 +69798,17 @@
 	<programme channel="厦门卫视" start="20261231130000 +0800" stop="20261231134000 +0800">
 		<title lang="zh">斗阵来讲古</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261231134000 +0800" stop="20261231152500 +0800">
-		<title lang="zh">亲爱的翻译官(17-18)</title>
+	<programme channel="厦门卫视" start="20261231134000 +0800" stop="20261231143200 +0800">
+		<title lang="zh">亲爱的翻译官(17)</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261231152500 +0800" stop="20261231171500 +0800">
-		<title lang="zh">红色(13-14)</title>
+	<programme channel="厦门卫视" start="20261231143200 +0800" stop="20261231152500 +0800">
+		<title lang="zh">亲爱的翻译官(18)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261231152500 +0800" stop="20261231162000 +0800">
+		<title lang="zh">红色(13)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261231162000 +0800" stop="20261231171500 +0800">
+		<title lang="zh">红色(14)</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261231171500 +0800" stop="20261231173500 +0800">
 		<title lang="zh">上菜了新年(1)</title>
@@ -69784,10 +69823,13 @@
 		<title lang="zh">厦视新闻</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261231190000 +0800" stop="20261231193500 +0800">
-		<title lang="zh">新闻联播</title>
+		<title lang="zh">转播中央台新闻联播</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261231193500 +0800" stop="20261231211500 +0800">
-		<title lang="zh">父辈的荣耀(24-25)</title>
+	<programme channel="厦门卫视" start="20261231193500 +0800" stop="20261231202500 +0800">
+		<title lang="zh">父辈的荣耀(24)</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261231202500 +0800" stop="20261231211500 +0800">
+		<title lang="zh">父辈的荣耀(25)</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261231211500 +0800" stop="20261231213000 +0800">
 		<title lang="zh">上菜了新年(1)</title>
@@ -69802,7 +69844,7 @@
 		<title lang="zh">两岸秘密档案</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261231232000 +0800" stop="20261231235900 +0800">
-		<title lang="zh">鹿鼎记(23-24)</title>
+		<title lang="zh">鹿鼎记(23)</title>
 	</programme>
 	<channel id="吉林卫视">
 		<display-name lang="zh">吉林卫视</display-name>
@@ -75499,11 +75541,8 @@
 	<programme channel="宁夏卫视" start="20261231070100 +0800" stop="20261231073000 +0800">
 		<title lang="zh">宁夏新闻联播</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261231073000 +0800" stop="20261231075200 +0800">
+	<programme channel="宁夏卫视" start="20261231073000 +0800" stop="20261231081000 +0800">
 		<title lang="zh">新闻早点到</title>
-	</programme>
-	<programme channel="宁夏卫视" start="20261231075200 +0800" stop="20261231081000 +0800">
-		<title lang="zh">这里是宁夏</title>
 	</programme>
 	<programme channel="宁夏卫视" start="20261231081000 +0800" stop="20261231082200 +0800">
 		<title lang="zh">国宝时刻(1)</title>
@@ -75586,13 +75625,10 @@
 	<programme channel="宁夏卫视" start="20261231221500 +0800" stop="20261231222500 +0800">
 		<title lang="zh">拜托了磊哥(10)</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261231222500 +0800" stop="20261231225500 +0800">
-		<title lang="zh">丝路微短剧</title>
-	</programme>
-	<programme channel="宁夏卫视" start="20261231225500 +0800" stop="20261231234100 +0800">
+	<programme channel="宁夏卫视" start="20261231222500 +0800" stop="20261231231200 +0800">
 		<title lang="zh">天下长河(13)</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261231234100 +0800" stop="20261231235900 +0800">
+	<programme channel="宁夏卫视" start="20261231231200 +0800" stop="20261231235900 +0800">
 		<title lang="zh">天下长河(14)</title>
 	</programme>
 	<channel id="安多卫视">
@@ -77039,543 +77075,6 @@
 	<programme channel="安徽卫视" start="20270102001900 +0800" stop="20270102004600 +0800">
 		<title lang="zh">纪录片</title>
 		<desc lang="zh">欢迎使用</desc>
-	</programme>
-	<channel id="宝宝动画专区">
-		<display-name lang="zh">宝宝动画专区</display-name>
-	</channel>
-	<programme channel="宝宝动画专区" start="20261225175100 +0800" stop="20261225180400 +0800">
-		<title lang="zh">小老虎泰格[3]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225180400 +0800" stop="20261225181600 +0800">
-		<title lang="zh">小老虎泰格[4]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225181600 +0800" stop="20261225183000 +0800">
-		<title lang="zh">小老虎泰格[1]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225183000 +0800" stop="20261225184300 +0800">
-		<title lang="zh">小老虎泰格[2]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225184300 +0800" stop="20261225185500 +0800">
-		<title lang="zh">小老虎泰格[3]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225185500 +0800" stop="20261225190800 +0800">
-		<title lang="zh">小老虎泰格[4]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225190800 +0800" stop="20261225192200 +0800">
-		<title lang="zh">小老虎泰格[1]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225192200 +0800" stop="20261225193500 +0800">
-		<title lang="zh">小老虎泰格[2]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225193500 +0800" stop="20261225194700 +0800">
-		<title lang="zh">小老虎泰格[3]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225194700 +0800" stop="20261225200000 +0800">
-		<title lang="zh">小老虎泰格[4]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225200000 +0800" stop="20261225201400 +0800">
-		<title lang="zh">小老虎泰格[1]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225201400 +0800" stop="20261225202600 +0800">
-		<title lang="zh">小老虎泰格[2]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225202600 +0800" stop="20261225203900 +0800">
-		<title lang="zh">小老虎泰格[3]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225203900 +0800" stop="20261225205100 +0800">
-		<title lang="zh">小老虎泰格[4]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225205100 +0800" stop="20261225210600 +0800">
-		<title lang="zh">小老虎泰格[1]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225210600 +0800" stop="20261225211800 +0800">
-		<title lang="zh">小老虎泰格[2]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225211800 +0800" stop="20261225213100 +0800">
-		<title lang="zh">小老虎泰格[3]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225213100 +0800" stop="20261225214300 +0800">
-		<title lang="zh">小老虎泰格[4]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225214300 +0800" stop="20261225215700 +0800">
-		<title lang="zh">小老虎泰格[1]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225215700 +0800" stop="20261225221000 +0800">
-		<title lang="zh">小老虎泰格[2]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225221000 +0800" stop="20261225222200 +0800">
-		<title lang="zh">小老虎泰格[3]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225222200 +0800" stop="20261225223500 +0800">
-		<title lang="zh">小老虎泰格[4]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225223500 +0800" stop="20261225224900 +0800">
-		<title lang="zh">小老虎泰格[1]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225224900 +0800" stop="20261225230200 +0800">
-		<title lang="zh">小老虎泰格[2]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225230200 +0800" stop="20261225231400 +0800">
-		<title lang="zh">小老虎泰格[3]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225231400 +0800" stop="20261225232700 +0800">
-		<title lang="zh">小老虎泰格[4]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225232700 +0800" stop="20261225234100 +0800">
-		<title lang="zh">小老虎泰格[1]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225234100 +0800" stop="20261225235300 +0800">
-		<title lang="zh">小老虎泰格[2]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261225235300 +0800" stop="20261225000600 +0800">
-		<title lang="zh">小老虎泰格[3]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226174800 +0800" stop="20261226180100 +0800">
-		<title lang="zh">小老虎泰格[6]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226180100 +0800" stop="20261226181300 +0800">
-		<title lang="zh">小老虎泰格[7]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226181300 +0800" stop="20261226182600 +0800">
-		<title lang="zh">小老虎泰格[8]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226182600 +0800" stop="20261226183800 +0800">
-		<title lang="zh">小老虎泰格[5]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226183800 +0800" stop="20261226185100 +0800">
-		<title lang="zh">小老虎泰格[6]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226185100 +0800" stop="20261226190300 +0800">
-		<title lang="zh">小老虎泰格[7]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226190300 +0800" stop="20261226191600 +0800">
-		<title lang="zh">小老虎泰格[8]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226191600 +0800" stop="20261226192800 +0800">
-		<title lang="zh">小老虎泰格[5]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226192800 +0800" stop="20261226194100 +0800">
-		<title lang="zh">小老虎泰格[6]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226194100 +0800" stop="20261226195300 +0800">
-		<title lang="zh">小老虎泰格[7]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226195300 +0800" stop="20261226200600 +0800">
-		<title lang="zh">小老虎泰格[8]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226200600 +0800" stop="20261226201800 +0800">
-		<title lang="zh">小老虎泰格[5]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226201800 +0800" stop="20261226203100 +0800">
-		<title lang="zh">小老虎泰格[6]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226203100 +0800" stop="20261226204300 +0800">
-		<title lang="zh">小老虎泰格[7]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226204300 +0800" stop="20261226205600 +0800">
-		<title lang="zh">小老虎泰格[8]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226205600 +0800" stop="20261226210800 +0800">
-		<title lang="zh">小老虎泰格[5]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226210800 +0800" stop="20261226212100 +0800">
-		<title lang="zh">小老虎泰格[6]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226212100 +0800" stop="20261226213300 +0800">
-		<title lang="zh">小老虎泰格[7]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226213300 +0800" stop="20261226214600 +0800">
-		<title lang="zh">小老虎泰格[8]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226214600 +0800" stop="20261226215800 +0800">
-		<title lang="zh">小老虎泰格[5]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226215800 +0800" stop="20261226221100 +0800">
-		<title lang="zh">小老虎泰格[6]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226221100 +0800" stop="20261226222300 +0800">
-		<title lang="zh">小老虎泰格[7]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226222300 +0800" stop="20261226223600 +0800">
-		<title lang="zh">小老虎泰格[8]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226223600 +0800" stop="20261226224800 +0800">
-		<title lang="zh">小老虎泰格[5]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226224800 +0800" stop="20261226230100 +0800">
-		<title lang="zh">小老虎泰格[6]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226230100 +0800" stop="20261226231300 +0800">
-		<title lang="zh">小老虎泰格[7]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226231300 +0800" stop="20261226232600 +0800">
-		<title lang="zh">小老虎泰格[8]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226232600 +0800" stop="20261226233800 +0800">
-		<title lang="zh">小老虎泰格[5]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226233800 +0800" stop="20261226235100 +0800">
-		<title lang="zh">小老虎泰格[6]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261226235100 +0800" stop="20261226000300 +0800">
-		<title lang="zh">小老虎泰格[7]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227175800 +0800" stop="20261227181100 +0800">
-		<title lang="zh">小老虎泰格[11]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227181100 +0800" stop="20261227182300 +0800">
-		<title lang="zh">小老虎泰格[12]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227182300 +0800" stop="20261227183600 +0800">
-		<title lang="zh">小老虎泰格[9]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227183600 +0800" stop="20261227184800 +0800">
-		<title lang="zh">小老虎泰格[10]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227184800 +0800" stop="20261227190100 +0800">
-		<title lang="zh">小老虎泰格[11]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227190100 +0800" stop="20261227191300 +0800">
-		<title lang="zh">小老虎泰格[12]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227191300 +0800" stop="20261227192600 +0800">
-		<title lang="zh">小老虎泰格[9]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227192600 +0800" stop="20261227193800 +0800">
-		<title lang="zh">小老虎泰格[10]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227193800 +0800" stop="20261227195100 +0800">
-		<title lang="zh">小老虎泰格[11]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227195100 +0800" stop="20261227200300 +0800">
-		<title lang="zh">小老虎泰格[12]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227200300 +0800" stop="20261227201600 +0800">
-		<title lang="zh">小老虎泰格[9]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227201600 +0800" stop="20261227202800 +0800">
-		<title lang="zh">小老虎泰格[10]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227202800 +0800" stop="20261227204100 +0800">
-		<title lang="zh">小老虎泰格[11]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227204100 +0800" stop="20261227205300 +0800">
-		<title lang="zh">小老虎泰格[12]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227205300 +0800" stop="20261227210600 +0800">
-		<title lang="zh">小老虎泰格[9]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227210600 +0800" stop="20261227211800 +0800">
-		<title lang="zh">小老虎泰格[10]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227211800 +0800" stop="20261227213100 +0800">
-		<title lang="zh">小老虎泰格[11]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227213100 +0800" stop="20261227214300 +0800">
-		<title lang="zh">小老虎泰格[12]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227214300 +0800" stop="20261227215600 +0800">
-		<title lang="zh">小老虎泰格[9]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227215600 +0800" stop="20261227220800 +0800">
-		<title lang="zh">小老虎泰格[10]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227220800 +0800" stop="20261227222100 +0800">
-		<title lang="zh">小老虎泰格[11]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227222100 +0800" stop="20261227223300 +0800">
-		<title lang="zh">小老虎泰格[12]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227223300 +0800" stop="20261227224600 +0800">
-		<title lang="zh">小老虎泰格[9]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227224600 +0800" stop="20261227225800 +0800">
-		<title lang="zh">小老虎泰格[10]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227225800 +0800" stop="20261227231100 +0800">
-		<title lang="zh">小老虎泰格[11]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227231100 +0800" stop="20261227232300 +0800">
-		<title lang="zh">小老虎泰格[12]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227232300 +0800" stop="20261227233600 +0800">
-		<title lang="zh">小老虎泰格[9]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227233600 +0800" stop="20261227234800 +0800">
-		<title lang="zh">小老虎泰格[10]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261227234800 +0800" stop="20261227000100 +0800">
-		<title lang="zh">小老虎泰格[11]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228175600 +0800" stop="20261228180800 +0800">
-		<title lang="zh">小老虎泰格[15]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228180800 +0800" stop="20261228182100 +0800">
-		<title lang="zh">小老虎泰格[16]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228182100 +0800" stop="20261228183300 +0800">
-		<title lang="zh">小老虎泰格[13]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228183300 +0800" stop="20261228184600 +0800">
-		<title lang="zh">小老虎泰格[14]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228184600 +0800" stop="20261228185800 +0800">
-		<title lang="zh">小老虎泰格[15]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228185800 +0800" stop="20261228191100 +0800">
-		<title lang="zh">小老虎泰格[16]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228191100 +0800" stop="20261228192300 +0800">
-		<title lang="zh">小老虎泰格[13]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228192300 +0800" stop="20261228193600 +0800">
-		<title lang="zh">小老虎泰格[14]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228193600 +0800" stop="20261228194800 +0800">
-		<title lang="zh">小老虎泰格[15]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228194800 +0800" stop="20261228200100 +0800">
-		<title lang="zh">小老虎泰格[16]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228200100 +0800" stop="20261228201300 +0800">
-		<title lang="zh">小老虎泰格[13]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228201300 +0800" stop="20261228202600 +0800">
-		<title lang="zh">小老虎泰格[14]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228202600 +0800" stop="20261228203800 +0800">
-		<title lang="zh">小老虎泰格[15]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228203800 +0800" stop="20261228205100 +0800">
-		<title lang="zh">小老虎泰格[16]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228205100 +0800" stop="20261228210300 +0800">
-		<title lang="zh">小老虎泰格[13]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228210300 +0800" stop="20261228211600 +0800">
-		<title lang="zh">小老虎泰格[14]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228211600 +0800" stop="20261228212800 +0800">
-		<title lang="zh">小老虎泰格[15]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228212800 +0800" stop="20261228214100 +0800">
-		<title lang="zh">小老虎泰格[16]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228214100 +0800" stop="20261228215300 +0800">
-		<title lang="zh">小老虎泰格[13]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228215300 +0800" stop="20261228220600 +0800">
-		<title lang="zh">小老虎泰格[14]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228220600 +0800" stop="20261228221800 +0800">
-		<title lang="zh">小老虎泰格[15]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228221800 +0800" stop="20261228223100 +0800">
-		<title lang="zh">小老虎泰格[16]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228223100 +0800" stop="20261228224300 +0800">
-		<title lang="zh">小老虎泰格[13]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228224300 +0800" stop="20261228225600 +0800">
-		<title lang="zh">小老虎泰格[14]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228225600 +0800" stop="20261228230800 +0800">
-		<title lang="zh">小老虎泰格[15]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228230800 +0800" stop="20261228232100 +0800">
-		<title lang="zh">小老虎泰格[16]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228232100 +0800" stop="20261228233300 +0800">
-		<title lang="zh">小老虎泰格[13]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228233300 +0800" stop="20261228234600 +0800">
-		<title lang="zh">小老虎泰格[14]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228234600 +0800" stop="20261228235800 +0800">
-		<title lang="zh">小老虎泰格[15]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261228235800 +0800" stop="20261228001100 +0800">
-		<title lang="zh">小老虎泰格[16]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229175300 +0800" stop="20261229180600 +0800">
-		<title lang="zh">小老虎泰格[18]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229180600 +0800" stop="20261229181800 +0800">
-		<title lang="zh">小老虎泰格[19]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229181800 +0800" stop="20261229183100 +0800">
-		<title lang="zh">小老虎泰格[20]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229183100 +0800" stop="20261229184300 +0800">
-		<title lang="zh">小老虎泰格[17]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229184300 +0800" stop="20261229185600 +0800">
-		<title lang="zh">小老虎泰格[18]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229185600 +0800" stop="20261229190800 +0800">
-		<title lang="zh">小老虎泰格[19]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229190800 +0800" stop="20261229192100 +0800">
-		<title lang="zh">小老虎泰格[20]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229192100 +0800" stop="20261229193300 +0800">
-		<title lang="zh">小老虎泰格[17]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229193300 +0800" stop="20261229194600 +0800">
-		<title lang="zh">小老虎泰格[18]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229194600 +0800" stop="20261229195800 +0800">
-		<title lang="zh">小老虎泰格[19]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229195800 +0800" stop="20261229201100 +0800">
-		<title lang="zh">小老虎泰格[20]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229201100 +0800" stop="20261229202300 +0800">
-		<title lang="zh">小老虎泰格[17]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229202300 +0800" stop="20261229203600 +0800">
-		<title lang="zh">小老虎泰格[18]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229203600 +0800" stop="20261229204800 +0800">
-		<title lang="zh">小老虎泰格[19]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229204800 +0800" stop="20261229210100 +0800">
-		<title lang="zh">小老虎泰格[20]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229210100 +0800" stop="20261229211300 +0800">
-		<title lang="zh">小老虎泰格[17]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229211300 +0800" stop="20261229212600 +0800">
-		<title lang="zh">小老虎泰格[18]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229212600 +0800" stop="20261229213800 +0800">
-		<title lang="zh">小老虎泰格[19]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229213800 +0800" stop="20261229215100 +0800">
-		<title lang="zh">小老虎泰格[20]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229215100 +0800" stop="20261229220300 +0800">
-		<title lang="zh">小老虎泰格[17]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229220300 +0800" stop="20261229221600 +0800">
-		<title lang="zh">小老虎泰格[18]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229221600 +0800" stop="20261229222800 +0800">
-		<title lang="zh">小老虎泰格[19]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229222800 +0800" stop="20261229224100 +0800">
-		<title lang="zh">小老虎泰格[20]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229224100 +0800" stop="20261229225300 +0800">
-		<title lang="zh">小老虎泰格[17]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229225300 +0800" stop="20261229230600 +0800">
-		<title lang="zh">小老虎泰格[18]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229230600 +0800" stop="20261229231800 +0800">
-		<title lang="zh">小老虎泰格[19]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229231800 +0800" stop="20261229233100 +0800">
-		<title lang="zh">小老虎泰格[20]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229233100 +0800" stop="20261229234300 +0800">
-		<title lang="zh">小老虎泰格[17]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229234300 +0800" stop="20261229235600 +0800">
-		<title lang="zh">小老虎泰格[18]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261229235600 +0800" stop="20261229000800 +0800">
-		<title lang="zh">小老虎泰格[19]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230175100 +0800" stop="20261230180300 +0800">
-		<title lang="zh">小老虎泰格[22]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230180300 +0800" stop="20261230181600 +0800">
-		<title lang="zh">小老虎泰格[23]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230181600 +0800" stop="20261230182800 +0800">
-		<title lang="zh">小老虎泰格[24]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230182800 +0800" stop="20261230184100 +0800">
-		<title lang="zh">小老虎泰格[21]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230184100 +0800" stop="20261230185300 +0800">
-		<title lang="zh">小老虎泰格[22]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230185300 +0800" stop="20261230190600 +0800">
-		<title lang="zh">小老虎泰格[23]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230190600 +0800" stop="20261230191800 +0800">
-		<title lang="zh">小老虎泰格[24]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230191800 +0800" stop="20261230193100 +0800">
-		<title lang="zh">小老虎泰格[21]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230193100 +0800" stop="20261230194300 +0800">
-		<title lang="zh">小老虎泰格[22]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230194300 +0800" stop="20261230195600 +0800">
-		<title lang="zh">小老虎泰格[23]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230195600 +0800" stop="20261230200800 +0800">
-		<title lang="zh">小老虎泰格[24]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230200800 +0800" stop="20261230202100 +0800">
-		<title lang="zh">小老虎泰格[21]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230202100 +0800" stop="20261230203300 +0800">
-		<title lang="zh">小老虎泰格[22]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230203300 +0800" stop="20261230204600 +0800">
-		<title lang="zh">小老虎泰格[23]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230204600 +0800" stop="20261230205800 +0800">
-		<title lang="zh">小老虎泰格[24]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230205800 +0800" stop="20261230211100 +0800">
-		<title lang="zh">小老虎泰格[21]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230211100 +0800" stop="20261230212300 +0800">
-		<title lang="zh">小老虎泰格[22]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230212300 +0800" stop="20261230213600 +0800">
-		<title lang="zh">小老虎泰格[23]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230213600 +0800" stop="20261230214800 +0800">
-		<title lang="zh">小老虎泰格[24]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230214800 +0800" stop="20261230220100 +0800">
-		<title lang="zh">小老虎泰格[21]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230220100 +0800" stop="20261230221300 +0800">
-		<title lang="zh">小老虎泰格[22]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230221300 +0800" stop="20261230222600 +0800">
-		<title lang="zh">小老虎泰格[23]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230222600 +0800" stop="20261230223800 +0800">
-		<title lang="zh">小老虎泰格[24]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230223800 +0800" stop="20261230225100 +0800">
-		<title lang="zh">小老虎泰格[21]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230225100 +0800" stop="20261230230300 +0800">
-		<title lang="zh">小老虎泰格[22]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230230300 +0800" stop="20261230231600 +0800">
-		<title lang="zh">小老虎泰格[23]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230231600 +0800" stop="20261230232800 +0800">
-		<title lang="zh">小老虎泰格[24]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230232800 +0800" stop="20261230234100 +0800">
-		<title lang="zh">小老虎泰格[21]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230234100 +0800" stop="20261230235300 +0800">
-		<title lang="zh">小老虎泰格[22]</title>
-	</programme>
-	<programme channel="宝宝动画专区" start="20261230235300 +0800" stop="20261230000600 +0800">
-		<title lang="zh">小老虎泰格[23]</title>
 	</programme>
 	<channel id="山东卫视">
 		<display-name lang="zh">山东卫视</display-name>
@@ -85436,8 +84935,11 @@
 	<programme channel="梨园" start="20270101224000 +0800" stop="20270101234000 +0800">
 		<title lang="zh">施公案</title>
 	</programme>
-	<programme channel="梨园" start="20270101234000 +0800" stop="20270102000000 +0800">
+	<programme channel="梨园" start="20270101234000 +0800" stop="20270102000500 +0800">
 		<title lang="zh">名家讲戏</title>
+	</programme>
+	<programme channel="梨园" start="20270102000500 +0800" stop="20270102022600 +0800">
+		<title lang="zh">晋剧:战地黄花</title>
 	</programme>
 	<channel id="欢笑剧场">
 		<display-name lang="zh">欢笑剧场</display-name>
@@ -101794,174 +101296,6 @@
 	<programme channel="百变课堂专区" start="20261230235900 +0800" stop="20261230000300 +0800">
 		<title lang="zh">饮品：木槿糖浆美食课堂小思</title>
 	</programme>
-	<channel id="看天下精选专区">
-		<display-name lang="zh">看天下精选专区</display-name>
-	</channel>
-	<programme channel="看天下精选专区" start="20261225173700 +0800" stop="20261225182200 +0800">
-		<title lang="zh">辽沈战役－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261225182200 +0800" stop="20261225190700 +0800">
-		<title lang="zh">邙山墓影－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261225190700 +0800" stop="20261225195200 +0800">
-		<title lang="zh">红色别离－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261225195200 +0800" stop="20261225203700 +0800">
-		<title lang="zh">美人心计－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261225203700 +0800" stop="20261225212200 +0800">
-		<title lang="zh">西安风云－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261225212200 +0800" stop="20261225220700 +0800">
-		<title lang="zh">辽沈战役－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261225220700 +0800" stop="20261225225200 +0800">
-		<title lang="zh">邙山墓影－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261225225200 +0800" stop="20261225233700 +0800">
-		<title lang="zh">红色别离－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261225233700 +0800" stop="20261225002200 +0800">
-		<title lang="zh">美人心计－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261226175200 +0800" stop="20261226183700 +0800">
-		<title lang="zh">铜雀台－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261226183700 +0800" stop="20261226192200 +0800">
-		<title lang="zh">千年莫高－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261226192200 +0800" stop="20261226200700 +0800">
-		<title lang="zh">南宋芳华－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261226200700 +0800" stop="20261226205200 +0800">
-		<title lang="zh">铜雀台－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261226205200 +0800" stop="20261226213700 +0800">
-		<title lang="zh">千年莫高－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261226213700 +0800" stop="20261226222200 +0800">
-		<title lang="zh">南宋芳华－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261226222200 +0800" stop="20261226230200 +0800">
-		<title lang="zh">古滇迷云－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261226230200 +0800" stop="20261226234700 +0800">
-		<title lang="zh">铜雀台－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261226234700 +0800" stop="20261226003200 +0800">
-		<title lang="zh">南宋芳华－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261227172200 +0800" stop="20261227180200 +0800">
-		<title lang="zh">古滇迷云－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261227180200 +0800" stop="20261227184700 +0800">
-		<title lang="zh">铜雀台－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261227184700 +0800" stop="20261227193200 +0800">
-		<title lang="zh">千年莫高－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261227193200 +0800" stop="20261227201700 +0800">
-		<title lang="zh">南宋芳华－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261227201700 +0800" stop="20261227210200 +0800">
-		<title lang="zh">铜雀台－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261227210200 +0800" stop="20261227214700 +0800">
-		<title lang="zh">千年莫高－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261227214700 +0800" stop="20261227223200 +0800">
-		<title lang="zh">南宋芳华－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261227223200 +0800" stop="20261227231200 +0800">
-		<title lang="zh">古滇迷云－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261227231200 +0800" stop="20261227235700 +0800">
-		<title lang="zh">铜雀台－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261227235700 +0800" stop="20261227004200 +0800">
-		<title lang="zh">南宋芳华－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261228175600 +0800" stop="20261228184100 +0800">
-		<title lang="zh">辽沈战役－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261228184100 +0800" stop="20261228192600 +0800">
-		<title lang="zh">邙山墓影－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261228192600 +0800" stop="20261228201100 +0800">
-		<title lang="zh">红色别离－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261228201100 +0800" stop="20261228205600 +0800">
-		<title lang="zh">美人心计－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261228205600 +0800" stop="20261228214100 +0800">
-		<title lang="zh">西安风云－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261228214100 +0800" stop="20261228222600 +0800">
-		<title lang="zh">辽沈战役－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261228222600 +0800" stop="20261228231100 +0800">
-		<title lang="zh">邙山墓影－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261228231100 +0800" stop="20261228235600 +0800">
-		<title lang="zh">红色别离－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261228235600 +0800" stop="20261228004100 +0800">
-		<title lang="zh">美人心计－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261229173100 +0800" stop="20261229181100 +0800">
-		<title lang="zh">古滇迷云－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261229181100 +0800" stop="20261229185600 +0800">
-		<title lang="zh">铜雀台－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261229185600 +0800" stop="20261229194100 +0800">
-		<title lang="zh">千年莫高－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261229194100 +0800" stop="20261229202600 +0800">
-		<title lang="zh">南宋芳华－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261229202600 +0800" stop="20261229211100 +0800">
-		<title lang="zh">铜雀台－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261229211100 +0800" stop="20261229215600 +0800">
-		<title lang="zh">千年莫高－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261229215600 +0800" stop="20261229224100 +0800">
-		<title lang="zh">南宋芳华－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261229224100 +0800" stop="20261229232100 +0800">
-		<title lang="zh">古滇迷云－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261229232100 +0800" stop="20261229000600 +0800">
-		<title lang="zh">铜雀台－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261230172100 +0800" stop="20261230180600 +0800">
-		<title lang="zh">辽沈战役－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261230180600 +0800" stop="20261230185100 +0800">
-		<title lang="zh">邙山墓影－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261230185100 +0800" stop="20261230193600 +0800">
-		<title lang="zh">红色别离－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261230193600 +0800" stop="20261230202100 +0800">
-		<title lang="zh">美人心计－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261230202100 +0800" stop="20261230210600 +0800">
-		<title lang="zh">西安风云－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261230210600 +0800" stop="20261230215100 +0800">
-		<title lang="zh">辽沈战役－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261230215100 +0800" stop="20261230223500 +0800">
-		<title lang="zh">邙山墓影－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261230223500 +0800" stop="20261230232100 +0800">
-		<title lang="zh">红色别离－博物馆之夜－国产</title>
-	</programme>
-	<programme channel="看天下精选专区" start="20261230232100 +0800" stop="20261230000500 +0800">
-		<title lang="zh">美人心计－博物馆之夜－国产</title>
-	</programme>
 	<channel id="精彩影视">
 		<display-name lang="zh">精彩影视</display-name>
 	</channel>
@@ -102510,6 +101844,9 @@
 	</channel>
 	<channel id="精选">
 		<display-name lang="zh">戏曲精选专区</display-name>
+	</channel>
+	<channel id="精选">
+		<display-name lang="zh">看天下精选专区</display-name>
 	</channel>
 	<programme channel="精选" start="20261225000000 +0800" stop="20261225003700 +0800">
 		<title lang="zh">德维塔耶夫</title>
